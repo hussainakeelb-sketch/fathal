@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T08:43:21.161Z",
+ "updated": "2026-11-29T08:16:12.284Z",
  "reports": [],
  "flagged": [
   {
@@ -1241,6 +1241,30 @@
    "q": "شنو اسم صوت الغزال؟",
    "a": "البغام",
    "flag": "audit: \"البغام\" is not the standard Arabic name for a deer’s sound"
+  },
+  {
+   "cat": "prophets",
+   "id": "prophets-97d30f90",
+   "p": 400,
+   "q": "ضريح النبي العزير ينسبوه ليا محافظة عراقية؟",
+   "a": "ميسان",
+   "flag": "audit: The tomb of Prophet Uzair is not commonly linked to Maysan province."
+  },
+  {
+   "cat": "prophets",
+   "id": "prophets-44cd411e",
+   "p": 600,
+   "q": "شنو اسم أبو النبي موسى حسب المشهور؟",
+   "a": "عمران",
+   "flag": "audit: Moses’ father is not named Imran in Islamic tradition; the name is Amram/Amir."
+  },
+  {
+   "cat": "prophets",
+   "id": "prophets-87f2a435",
+   "p": 600,
+   "q": "حسب القرآن، شگد اشتغل موسى عند أبو زوجته؟",
+   "a": "8 أو 10 سنين",
+   "flag": "audit: The Qur'an states Moses worked for eight years (not “8 or 10”)."
   },
   {
    "cat": "cartoons",
