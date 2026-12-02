@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:56:21.537Z",
+ "updated": "2026-12-02T22:23:23.047Z",
  "reports": [],
  "flagged": [
   {
@@ -1305,6 +1305,30 @@
    "q": "بـ\"عدنان ولينا\"، شنو اسم صديق عدنان الولد الشجاع؟",
    "a": "عبسي",
    "flag": "audit: Friend’s name is not ‘عبسي’; answer is incorrect"
+  },
+  {
+   "cat": "anime",
+   "id": "anime-3129ffac",
+   "p": 200,
+   "q": "بـ\"المحقق كونان\"، شنو اسم المنظمة الشريرة؟",
+   "a": "منظمة الرجال السود",
+   "flag": "audit: Organization name is 'المنظمة السوداء', not 'منظمة الرجال السود'"
+  },
+  {
+   "cat": "anime",
+   "id": "anime-4824e220",
+   "p": 200,
+   "q": "بفيلم \"المخطوفة\"، شنو اسم البنية البطلة؟",
+   "a": "تشيهيرو",
+   "flag": "audit: Heroine of Spirited Away is Chihiro, not Chihiro Kaneko"
+  },
+  {
+   "cat": "anime",
+   "id": "anime-a4f05126",
+   "p": 400,
+   "q": "بـ\"دراغون بول\"، شنو يسمّون اندماج غوكو وفيجيتا؟",
+   "a": "فيجيتو أو غوجيتا",
+   "flag": "audit: Question expects a single fusion name (Vegito or Gogeta), answer gives both"
   }
  ]
 }
