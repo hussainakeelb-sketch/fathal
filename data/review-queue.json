@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:23:23.047Z",
+ "updated": "2026-12-04T01:41:44.253Z",
  "reports": [],
  "flagged": [
   {
@@ -1329,6 +1329,54 @@
    "q": "بـ\"دراغون بول\"، شنو يسمّون اندماج غوكو وفيجيتا؟",
    "a": "فيجيتو أو غوجيتا",
    "flag": "audit: Question expects a single fusion name (Vegito or Gogeta), answer gives both"
+  },
+  {
+   "cat": "fix-it",
+   "id": "fix-it-2bfb9f65",
+   "p": 200,
+   "q": "صحّح الخطأ: القوة الجوية فاز بكأس الاتحاد الآسيوي مرتين ورا بعض",
+   "a": "3 مرات ورا بعض",
+   "flag": "audit: Al‑Quwa Al‑Jawiya won the AFC Cup only once, not three times"
+  },
+  {
+   "cat": "fix-it",
+   "id": "fix-it-7e82fbcc",
+   "p": 200,
+   "q": "صحّح الخطأ: الحضر جانت عاصمة العباسيين",
+   "a": "جانت عاصمة مملكة عربية بالعصر الفرثي",
+   "flag": "audit: Correction given is historically inaccurate; Jant was never a Arab kingdom capital"
+  },
+  {
+   "cat": "fix-it",
+   "id": "fix-it-ce143f10",
+   "p": 400,
+   "q": "صحّح الخطأ: جامعة بغداد صمّمها لو كوربوزييه",
+   "a": "صمّمها والتر غروبيوس",
+   "flag": "audit: University of Baghdad was not designed by either Le Corbusier or Walter Gropius"
+  },
+  {
+   "cat": "fix-it",
+   "id": "fix-it-f3d8b104",
+   "p": 400,
+   "q": "صحّح الخطأ: أيمن حسين سجّل 3 أهداف بكأس آسيا 2023",
+   "a": "6 أهداف",
+   "flag": "audit: Goal tally for Ayman Hussein in 2023 Asian Cup is not 6"
+  },
+  {
+   "cat": "fix-it",
+   "id": "fix-it-e3af5347",
+   "p": 600,
+   "q": "صحّح الخطأ: نقش بهستون فكّ رموزه شامبليون",
+   "a": "هنري رولنسون، وشامبليون فكّ الهيروغليفية",
+   "flag": "audit: Champollion did not decipher Behistun; only Rawlinson"
+  },
+  {
+   "cat": "fix-it",
+   "id": "fix-it-a9882801",
+   "p": 600,
+   "q": "صحّح الخطأ: زقورة عقرقوف بناها نبوخذ نصر",
+   "a": "كوريگالزو الأول",
+   "flag": "audit: Ziggurat of Aqarqouq not built by Nebuchadnezzar; answer incorrect"
   }
  ]
 }
