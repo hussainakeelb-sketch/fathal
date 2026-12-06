@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:46:18.200Z",
+ "updated": "2026-12-06T08:29:11.485Z",
  "reports": [],
  "flagged": [
   {
@@ -297,6 +297,38 @@
    "q": "منو المنتج الموسيقي الأمريكي الأسطوري الي تعاون ويا كاظم الساهر؟",
    "a": "كوينسي جونز",
    "flag": "audit: Quincy Jones has no recorded collaboration with Kadim Al Sahir"
+  },
+  {
+   "cat": "who-said",
+   "id": "who-said-04f1f0cb",
+   "p": 200,
+   "q": "منو القائل: \"وجدتها! وجدتها!\"؟",
+   "a": "أرخميدس",
+   "flag": "audit: Attributed to Archimedes, not relevant to category"
+  },
+  {
+   "cat": "who-said",
+   "id": "who-said-9704ad11",
+   "p": 200,
+   "q": "منو القائل: \"تكلّم حتى أراك\"؟",
+   "a": "سقراط",
+   "flag": "audit: Socratic quote, outside allowed content"
+  },
+  {
+   "cat": "who-said",
+   "id": "who-said-90041447",
+   "p": 200,
+   "q": "منو القائل: \"الخيال أهم من المعرفة\"؟",
+   "a": "ألبرت أينشتاين",
+   "flag": "audit: Quote by Einstein, not an Arabic proverb or TV line"
+  },
+  {
+   "cat": "who-said",
+   "id": "who-said-4849f127",
+   "p": 200,
+   "q": "منو القائل: \"أكون أو لا أكون، تلك هي المسألة\"؟",
+   "a": "شكسبير",
+   "flag": "audit: Shakespeare quote, not Arabic TV or proverb"
   },
   {
    "cat": "golden-tv",
