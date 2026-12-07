@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:29:11.485Z",
+ "updated": "2026-12-07T09:21:02.088Z",
  "reports": [],
  "flagged": [
   {
@@ -329,6 +329,78 @@
    "q": "منو القائل: \"أكون أو لا أكون، تلك هي المسألة\"؟",
    "a": "شكسبير",
    "flag": "audit: Shakespeare quote, not Arabic TV or proverb"
+  },
+  {
+   "cat": "who-said",
+   "id": "who-said-157c7ac9",
+   "p": 200,
+   "q": "منو القائل: \"سلامٌ من صبا بردى أرقّ\"؟",
+   "a": "أحمد شوقي",
+   "flag": "audit: Quote is not by Ahmed Shawqi"
+  },
+  {
+   "cat": "who-said",
+   "id": "who-said-8eb2dd76",
+   "p": 400,
+   "q": "منو القائل: \"أنا من بدّل بالكتب الصحابا\"؟",
+   "a": "أحمد شوقي",
+   "flag": "audit: Line is by al‑Mutanabbi, not Ahmed Shawqi"
+  },
+  {
+   "cat": "who-said",
+   "id": "who-said-32494f11",
+   "p": 400,
+   "q": "منو القائل: \"لا شيء في الحياة يجب أن نخاف منه، فقط يجب أن نفهمه\"؟",
+   "a": "ماري كوري",
+   "flag": "audit: Quote is not from Marie Curie and not from an Iraqi series or proverb"
+  },
+  {
+   "cat": "who-said",
+   "id": "who-said-efab32b5",
+   "p": 600,
+   "q": "منو القائل: \"إذا بلغ الرأي المشورة فاستعن، برأي نصيحٍ أو نصيحة حازمِ\"؟",
+   "a": "بشار بن برد",
+   "flag": "audit: No such verse by Bashar ibn Burd; inaccurate"
+  },
+  {
+   "cat": "who-said",
+   "id": "who-said-6f53b5be",
+   "p": 600,
+   "q": "منو القائل: \"يا قوم أذني لبعض الحيّ عاشقةٌ، والأذن تعشق قبل العين أحيانا\"؟",
+   "a": "بشار بن برد",
+   "flag": "audit: Not a verse of Bashar ibn Burd; unrelated to allowed sources"
+  },
+  {
+   "cat": "who-said",
+   "id": "who-said-f525b05d",
+   "p": 600,
+   "q": "منو القائل: \"إذا لم تستطع شيئاً فدعه، وجاوزه إلى ما تستطيعُ\"؟",
+   "a": "عمرو بن معدي كرب",
+   "flag": "audit: Quote is not from Amr ibn Ma'di Karib; does not belong to TV/poetry category"
+  },
+  {
+   "cat": "who-said",
+   "id": "who-said-061a4ee6",
+   "p": 600,
+   "q": "منو القائل: \"ونحن أناسٌ لا توسّط عندنا\"؟",
+   "a": "أبو فراس الحمداني",
+   "flag": "audit: Quote not from Abu Firas; answer incorrect"
+  },
+  {
+   "cat": "who-said",
+   "id": "who-said-7b3830f3",
+   "p": 600,
+   "q": "منو القائل: \"والنفس راغبةٌ إذا رغّبتها، وإذا تُردّ إلى قليلٍ تقنعُ\"؟",
+   "a": "أبو ذؤيب الهذلي",
+   "flag": "audit: Quote not by Abu Dhuʾīb al‑Hudhali; answer incorrect"
+  },
+  {
+   "cat": "who-said",
+   "id": "who-said-a04631bb",
+   "p": 600,
+   "q": "منو القائل: \"قد يُدرك المتأنّي بعض حاجته، وقد يكون مع المستعجل الزللُ\"؟",
+   "a": "القطامي",
+   "flag": "audit: Quote not by Al‑Qatami; answer incorrect"
   },
   {
    "cat": "golden-tv",
