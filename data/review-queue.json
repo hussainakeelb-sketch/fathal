@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:21:02.088Z",
+ "updated": "2026-12-08T11:34:07.493Z",
  "reports": [],
  "flagged": [
   {
@@ -497,6 +497,14 @@
    "q": "المخرج عمانوئيل رسام صار رئيس قسم الدراما بالتلفزيون بيا سنة؟",
    "a": "1979",
    "flag": "audit: Ammanuel Rasam became head of drama in 1982, not 1979; answer likely wrong."
+  },
+  {
+   "cat": "guess-story",
+   "id": "guess-story-28ac8c75",
+   "p": 600,
+   "q": "احزر العمل العراقي: رواية عن حي بغدادي شعبي بالأربعينات وأهله الفقراء",
+   "a": "النخلة والجيران",
+   "flag": "audit: The clue misstates the setting; the novel is not about a 1940s poor Baghdad neighbourhood"
   },
   {
    "cat": "iraqi-football",
