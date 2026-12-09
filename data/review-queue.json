@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:34:07.493Z",
+ "updated": "2026-12-09T12:16:52.812Z",
  "reports": [],
  "flagged": [
   {
@@ -953,6 +953,14 @@
    "q": "يا نادي فاز بكأس العالم للأندية بنظامها الجديد سنة 2025؟",
    "a": "تشيلسي",
    "flag": "audit: The 2025 Club World Cup has not occurred; answer is speculative and invalid"
+  },
+  {
+   "cat": "who-am-i-sport",
+   "id": "who-am-i-sport-5d652ba8",
+   "p": 200,
+   "q": "أنا لاعب تنس صربي، فزت بالذهبية الأولمبية بأولمبياد باريس 2024، منو أنا؟",
+   "a": "نوفاك ديوكوفيتش",
+   "flag": "audit: Novak Djokovic has not won an Olympic gold medal, let alone at Paris 2024."
   },
   {
    "cat": "poets",
