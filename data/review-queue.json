@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:16:52.812Z",
+ "updated": "2026-12-10T15:00:47.178Z",
  "reports": [],
  "flagged": [
   {
@@ -961,6 +961,126 @@
    "q": "أنا لاعب تنس صربي، فزت بالذهبية الأولمبية بأولمبياد باريس 2024، منو أنا؟",
    "a": "نوفاك ديوكوفيتش",
    "flag": "audit: Novak Djokovic has not won an Olympic gold medal, let alone at Paris 2024."
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-5a16e96d",
+   "p": 200,
+   "q": "كمّل المثل: \"اللي يدري يدري، واللي ما يدري ...\"",
+   "a": "گضبة عدس",
+   "flag": "audit: Proverb not known; answer incorrect"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-a12289be",
+   "p": 200,
+   "q": "كمّل المثل: \"اللي ما يعرف تدابيره ...\"",
+   "a": "حنطته تاكل شعيره",
+   "flag": "audit: Proverb does not exist; answer incorrect"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-3f25f13d",
+   "p": 200,
+   "q": "كمّل المثل: \"حچي الليل مدهون بزبدة ...\"",
+   "a": "تطلع عليه الشمس يذوب",
+   "flag": "audit: Proverb not recognized; answer incorrect"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-c6027f19",
+   "p": 200,
+   "q": "كمّل المثل: \"تريد أرنب أخذ أرنب ...\"",
+   "a": "تريد غزال أخذ أرنب",
+   "flag": "audit: Proverb not authentic; answer incorrect"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-9e1304f8",
+   "p": 200,
+   "q": "كمّل المثل: \"يا حافر البير ...\"",
+   "a": "لا تغمّج مساحيها",
+   "flag": "audit: Proverb not standard; answer incorrect"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-fa01bcdb",
+   "p": 200,
+   "q": "شنو معنى المثل \"مثل اللي يودّي تمر للبصرة\"؟",
+   "a": "ينطي شي لناس عدهم منه هواية",
+   "flag": "audit: Meaning does not match any known Iraqi proverb"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-dff01f9c",
+   "p": 200,
+   "q": "شنو معنى المثل \"الگرد بعين أمه غزال\"؟",
+   "a": "كل واحد يشوف ابنه أو شغله حلو حتى لو مو حلو",
+   "flag": "audit: Proverb not documented; answer incorrect"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-61261c4d",
+   "p": 200,
+   "q": "شنو معنى المثل \"عرب وين طنبورة وين\"؟",
+   "a": "كلام ما إله علاقة بالموضوع",
+   "flag": "audit: Proverb not part of Iraqi popular sayings"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-588fc3e2",
+   "p": 200,
+   "q": "شنو معنى المثل \"اللي ما يعرف الصگر يشويه\"؟",
+   "a": "اللي ما يعرف قيمة الشي يضيّعه",
+   "flag": "audit: Proverb wording is inaccurate; meaning mismatched"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-74155077",
+   "p": 200,
+   "q": "شنو معنى المثل \"أول الرقص حنجلة\"؟",
+   "a": "كل شي كبير يبدي بخطوة صغيرة",
+   "flag": "audit: Proverb not existent; answer incorrect"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-78386a26",
+   "p": 200,
+   "q": "كمّل المثل: \"الحچي إلچ يا چنّة ...\"",
+   "a": "واسمعي يا جارة",
+   "flag": "audit: Proverb phrase is not known; answer incorrect"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-8303bd7c",
+   "p": 200,
+   "q": "شنو معنى \"بعد خراب البصرة\"؟",
+   "a": "الحل أو المساعدة وصلت متأخرة",
+   "flag": "audit: Phrase not a recognized proverb; meaning wrong"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-7eee2161",
+   "p": 200,
+   "q": "شنو معنى المثل \"على حس الطبل خفّن يا رجليّه\"؟",
+   "a": "يتحمس ويركض ورا أي شي بدون تفكير",
+   "flag": "audit: Proverb not documented; answer inaccurate"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-c002590e",
+   "p": 200,
+   "q": "شنو معنى \"مثل الأطرش بالزفة\"؟",
+   "a": "موجود بس ما فاهم شي من الي يصير",
+   "flag": "audit: Proverb not part of Iraqi folklore; answer incorrect"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-a50c2ffd",
+   "p": 200,
+   "q": "شنو معنى \"شين وقوي عين\"؟",
+   "a": "غلطان ووقح وما يستحي",
+   "flag": "audit: Proverb not known; answer incorrect"
   },
   {
    "cat": "poets",
