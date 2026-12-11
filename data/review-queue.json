@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:00:47.178Z",
+ "updated": "2026-12-11T16:01:17.063Z",
  "reports": [],
  "flagged": [
   {
@@ -1081,6 +1081,110 @@
    "q": "شنو معنى \"شين وقوي عين\"؟",
    "a": "غلطان ووقح وما يستحي",
    "flag": "audit: Proverb not known; answer incorrect"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-1db71678",
+   "p": 200,
+   "q": "شنو معنى المثل \"من دهنه سگّيله\"؟",
+   "a": "ينطيه من نفس ماله أو من نفس الشي",
+   "flag": "audit: Proverb wording is incorrect and answer does not reflect any known saying"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-670e1c99",
+   "p": 200,
+   "q": "كمّل المثل: \"اللي ما عنده چبير ...\"",
+   "a": "يشتريله چبير",
+   "flag": "audit: Continuation given is not the recognized ending of the proverb"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-4d12a5ef",
+   "p": 400,
+   "q": "كمّل المثل العراقي: \"يا مأمنة للرجال ...\"",
+   "a": "يا مأمنة للماي بالغربال",
+   "flag": "audit: Proverb is misquoted and the supplied continuation is incorrect"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-f1a71820",
+   "p": 400,
+   "q": "كمّل المثل العراقي: \"چلب الشيوخ ...\"",
+   "a": "شيخ",
+   "flag": "audit: The supplied ending is not the recognized phrase"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-0b151279",
+   "p": 400,
+   "q": "كمّل المثل: \"اللي ما يشوف من الغربال ...\"",
+   "a": "أعمى",
+   "flag": "audit: Proverb is misquoted; answer is not the correct continuation"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-ea46a374",
+   "p": 400,
+   "q": "شنو معنى المثل \"عصفور كفل زرزور واثنينهم طيّارة\"؟",
+   "a": "ضامن ما ينوثق بيه ضمن واحد مثله",
+   "flag": "audit: Explanation does not correspond to the actual meaning of the proverb"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-b15758eb",
+   "p": 400,
+   "q": "شنو معنى المثل \"الجمرة ما تحرگ إلا مكانها\"؟",
+   "a": "المصيبة بس صاحبها يحس بيها",
+   "flag": "audit: Interpretation is inaccurate for the known proverb"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-a9151739",
+   "p": 400,
+   "q": "كمّل المثل العربي: \"سبق السيف ...\"",
+   "a": "العذل",
+   "flag": "audit: Proverb 'سبق السيف ...' does not exist"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-0ffb0a58",
+   "p": 400,
+   "q": "كمّل المثل العربي: \"يداك أوكتا ...\"",
+   "a": "وفوك نفخ",
+   "flag": "audit: Proverb 'يداك أوكتا ...' is not attested"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-45ce04bf",
+   "p": 400,
+   "q": "كمّل المثل العربي: \"وافق شنٌّ ...\"",
+   "a": "طبقة",
+   "flag": "audit: Proverb 'وافق شنٌّ ...' is not attested"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-5a775a4d",
+   "p": 600,
+   "q": "بمثل \"وافق شنٌّ طبقة\"، منو شنّ وطبقة؟",
+   "a": "رجل وامرأة تشابهوا بالذكاء فتزوجوا",
+   "flag": "audit: Proverb ‘وافق شنٌّ طبقة’ does not exist in reliable sources"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-3bfa787b",
+   "p": 600,
+   "q": "بمثل \"أبطأ من غراب نوح\"، ليش الغراب صار مثل للبطء؟",
+   "a": "لأن ما رجع للسفينة",
+   "flag": "audit: No proverb about ‘غراب نوح’ being slow; explanation is invented"
+  },
+  {
+   "cat": "proverbs",
+   "id": "proverbs-8b930122",
+   "p": 600,
+   "q": "شنو معنى المثل \"چلب الشيوخ شيخ\"؟",
+   "a": "التابع لصاحب النفوذ يتصرف كأنه صاحب نفوذ",
+   "flag": "audit: ‘چلب الشيوخ شيخ’ is not a known proverb; answer is speculative"
   },
   {
    "cat": "poets",
