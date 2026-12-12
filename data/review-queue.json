@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:01:17.063Z",
+ "updated": "2026-12-12T15:18:39.367Z",
  "reports": [],
  "flagged": [
   {
@@ -1185,6 +1185,70 @@
    "q": "شنو معنى المثل \"چلب الشيوخ شيخ\"؟",
    "a": "التابع لصاحب النفوذ يتصرف كأنه صاحب نفوذ",
    "flag": "audit: ‘چلب الشيوخ شيخ’ is not a known proverb; answer is speculative"
+  },
+  {
+   "cat": "iraqi-words",
+   "id": "iraqi-words-0bb9a39c",
+   "p": 200,
+   "q": "شنو معنى كلمة \"قاط\"؟",
+   "a": "بدلة رسمية",
+   "flag": "audit: Meaning given is incorrect"
+  },
+  {
+   "cat": "iraqi-words",
+   "id": "iraqi-words-f1a0933d",
+   "p": 200,
+   "q": "شنو معنى كلمة \"سويچ\"؟",
+   "a": "مفتاح السيارة",
+   "flag": "audit: Word refers to electrical switch, not car key"
+  },
+  {
+   "cat": "iraqi-words",
+   "id": "iraqi-words-c2d63bb3",
+   "p": 200,
+   "q": "شنو معنى كلمة \"بريمز\"؟",
+   "a": "موقد نفطي صغير",
+   "flag": "audit: Definition does not match known usage"
+  },
+  {
+   "cat": "iraqi-words",
+   "id": "iraqi-words-a148bc76",
+   "p": 200,
+   "q": "شنو معنى كلمة \"لالة\"؟",
+   "a": "فانوس",
+   "flag": "audit: Word means 'lady' not 'lantern'"
+  },
+  {
+   "cat": "iraqi-words",
+   "id": "iraqi-words-f37a2c25",
+   "p": 200,
+   "q": "شنو معنى كلمة \"أغاتي\"؟",
+   "a": "سيدي (كلمة احترام)",
+   "flag": "audit: Origin/meaning likely incorrect"
+  },
+  {
+   "cat": "iraqi-words",
+   "id": "iraqi-words-7b87a182",
+   "p": 200,
+   "q": "شنو معنى كلمة \"دايخ\"؟",
+   "a": "متعب ومشوّش",
+   "flag": "audit: Definition of \"دايخ\" is incorrect"
+  },
+  {
+   "cat": "iraqi-words",
+   "id": "iraqi-words-40a375a6",
+   "p": 600,
+   "q": "كلمة \"استكان\" أصلها من يا لغة حسب الشائع؟",
+   "a": "الروسية",
+   "flag": "audit: استكان is of Turkish/Persian origin, not Russian"
+  },
+  {
+   "cat": "iraqi-words",
+   "id": "iraqi-words-84fde723",
+   "p": 600,
+   "q": "كلمة \"بنطرون\" من يا لغة أوروبية؟",
+   "a": "الإيطالية أو الفرنسية (بانتالون)",
+   "flag": "audit: بنطرون’s etymology is not clearly Italian or French; likely Turkish"
   },
   {
    "cat": "poets",
