@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:05:15.879Z",
+ "updated": "2026-12-14T15:12:40.009Z",
  "reports": [],
  "flagged": [
   {
@@ -1281,6 +1281,38 @@
    "q": "\"الماصة\" بالبغدادي شنو هي؟",
    "a": "طاولة الكتابة",
    "flag": "audit: ‘الماصة’ لا تعني طاولة كتابة؛ الكلمة تشير إلى أداة مسح أو مِلعقة"
+  },
+  {
+   "cat": "dialects",
+   "id": "dialects-853de524",
+   "p": 400,
+   "q": "حرف الضاد بلهجة الموصل يتحوّل لصوت يا حرف؟",
+   "a": "الظاء",
+   "flag": "audit: In Mosul dialect ض is not turned into ظ; the statement is inaccurate"
+  },
+  {
+   "cat": "dialects",
+   "id": "dialects-dcda3508",
+   "p": 600,
+   "q": "بالموصلي كلمة \"زِه\" تقابلها بالبغدادي يا كلمة؟",
+   "a": "عفيه (أو عاد)",
+   "flag": "audit: The Mosuli equivalent of “زِه” is not “عفيه/عاد”; the answer is doubtful."
+  },
+  {
+   "cat": "dialects",
+   "id": "dialects-21335b22",
+   "p": 600,
+   "q": "الموصلي شلون يلفظ \"عرق\"؟",
+   "a": "عوق",
+   "flag": "audit: Mosuli pronunciation of “عرق” is not “عوق”; the claim lacks verification."
+  },
+  {
+   "cat": "dialects",
+   "id": "dialects-e5b0d0ed",
+   "p": 600,
+   "q": "لهجة بغداد القديمة جانت قريبة ليا لهجة حالية؟",
+   "a": "الموصلية",
+   "flag": "audit: Old Baghdad dialect was not especially close to Mosuli; statement is inaccurate."
   },
   {
    "cat": "poets",
