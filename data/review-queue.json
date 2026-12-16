@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:59:34.895Z",
+ "updated": "2026-12-16T12:03:02.161Z",
  "reports": [],
  "flagged": [
   {
@@ -1497,6 +1497,62 @@
    "q": "بحيرة ساوة سطحها أعلى من الأرض الي حواليها، صح لو غلط؟",
    "a": "صح",
    "flag": "audit: سطح بحيرة ساوة ليس أعلى من الأرض المحيطة"
+  },
+  {
+   "cat": "food",
+   "id": "food-7e2cb0fc",
+   "p": 200,
+   "q": "\"الباگلة بالدهن\" تنحط فوگ شنو؟",
+   "a": "خبز مثرود",
+   "flag": "audit: خبز مثرود ليس من المكونات التقليدية للباگلة بالدهن"
+  },
+  {
+   "cat": "food",
+   "id": "food-2212a0b0",
+   "p": 400,
+   "q": "شنو اسم الأمعاء المحشية بالتمّن الي تنحط ويا الدولمة؟",
+   "a": "المصارين (البمبار)",
+   "flag": "audit: Intestines used in dolma are called المصاري, not المصارين (البمبار)"
+  },
+  {
+   "cat": "food",
+   "id": "food-d810eb8f",
+   "p": 400,
+   "q": "شنو \"الخريّط\" الي يسوّوه أهل الأهوار؟",
+   "a": "حلوى صفرة من لقاح نبات البردي",
+   "flag": "audit: ‘الخريط’ is not a sweet made from papyrus plant vaccine"
+  },
+  {
+   "cat": "food",
+   "id": "food-30010c55",
+   "p": 400,
+   "q": "شنو يسمّون كبة البطاطا بالعراقي؟",
+   "a": "چاپ البتيتة",
+   "flag": "audit: Potato kibbeh is called كبة بطاطا, not چاپ البتيتة"
+  },
+  {
+   "cat": "food",
+   "id": "food-70ef5eee",
+   "p": 400,
+   "q": "بالدولمة، شنو الخضرة الي تنحفر وتنحشى غير الباذنجان؟",
+   "a": "الطماطة والفلفل والبصل والشجر",
+   "flag": "audit: Question expects a single vegetable; answer lists several and is inaccurate"
+  },
+  {
+   "cat": "food",
+   "id": "food-16b33935",
+   "p": 400,
+   "q": "شنو \"خبز العروگ\"؟",
+   "a": "خبز معجون ويا لحم وخضرة وينخبز بالتنور",
+   "flag": "audit: Description of “خبز العروگ” is incorrect; it is not a baked bread with meat"
+  },
+  {
+   "cat": "food",
+   "id": "food-5878812b",
+   "p": 400,
+   "q": "\"السماق\" يحطّوه عادةً ويا يا أكلة مشوية؟",
+   "a": "الكباب والتكة",
+   "flag": "audit: Sumac is usually paired with kebab only; answer adds unrelated “التكة”"
   },
   {
    "cat": "tayyibeen",
