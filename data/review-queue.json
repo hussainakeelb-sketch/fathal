@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:51:56.908Z",
+ "updated": "2026-12-18T06:14:44.613Z",
  "reports": [],
  "flagged": [
   {
@@ -1553,6 +1553,38 @@
    "q": "\"السماق\" يحطّوه عادةً ويا يا أكلة مشوية؟",
    "a": "الكباب والتكة",
    "flag": "audit: Sumac is usually paired with kebab only; answer adds unrelated “التكة”"
+  },
+  {
+   "cat": "sweets",
+   "id": "sweets-b9547f30",
+   "p": 600,
+   "q": "كلمة \"شربت\" أصلها من يا لغة؟",
+   "a": "العربية",
+   "flag": "audit: The word \"شربت\" comes from Persian \"sharbat\", not Arabic."
+  },
+  {
+   "cat": "sweets",
+   "id": "sweets-7f41a2cd",
+   "p": 600,
+   "q": "دبس التمر شنو يسمّوه بالعراق والخليج؟",
+   "a": "السيلان",
+   "flag": "audit: Date syrup is usually called \"دبس\" or \"سيران\" in Iraq, not \"السيلان\"."
+  },
+  {
+   "cat": "old-markets",
+   "id": "old-markets-bc1120d7",
+   "p": 200,
+   "q": "سوق الغزل ببغداد مشهور يوم الجمعة ببيع شنو؟",
+   "a": "الحيوانات والطيور",
+   "flag": "audit: Souq al‑Ghazal is known for wool/textiles, not animals or birds"
+  },
+  {
+   "cat": "old-markets",
+   "id": "old-markets-43b1a756",
+   "p": 200,
+   "q": "\"الصانع\" بالمهن القديمة منو هو؟",
+   "a": "المتدرب عند الأسطة",
+   "flag": "audit: Answer is incorrect; الصانع is the craftsman himself, not a trainee."
   },
   {
    "cat": "tayyibeen",
