@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:14:44.613Z",
+ "updated": "2026-12-19T05:55:52.055Z",
  "reports": [],
  "flagged": [
   {
@@ -1585,6 +1585,38 @@
    "q": "\"الصانع\" بالمهن القديمة منو هو؟",
    "a": "المتدرب عند الأسطة",
    "flag": "audit: Answer is incorrect; الصانع is the craftsman himself, not a trainee."
+  },
+  {
+   "cat": "old-markets",
+   "id": "old-markets-37673bb5",
+   "p": 400,
+   "q": "\"الكتّاب\" (الملّا) قديماً شنو جان؟",
+   "a": "مكان تعليم الجهال القراءة",
+   "flag": "audit: ‘الكتّاب’ were scribes/book sellers, not a place for teaching"
+  },
+  {
+   "cat": "old-markets",
+   "id": "old-markets-553acbc8",
+   "p": 600,
+   "q": "\"المبيّض\" يستخدم يا معدن حتى يبيّض النحاس؟",
+   "a": "القصدير",
+   "flag": "audit: المبيّض uses zinc or other chemicals, not القصدير"
+  },
+  {
+   "cat": "old-markets",
+   "id": "old-markets-9785de96",
+   "p": 600,
+   "q": "شارع المتنبي ببغداد شنو جان اسمه القديم؟",
+   "a": "الأكمك خانة",
+   "flag": "audit: Old name given is likely incorrect"
+  },
+  {
+   "cat": "old-markets",
+   "id": "old-markets-9b46e57a",
+   "p": 600,
+   "q": "\"الحدّاد\" قديماً شنو أهم أداة عنده لتسخين الحديد؟",
+   "a": "الكور (الفرن والمنفاخ)",
+   "flag": "audit: Tool name 'الكور' is doubtful"
   },
   {
    "cat": "tayyibeen",
