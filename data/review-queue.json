@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:45:02.078Z",
+ "updated": "2026-12-22T07:17:18.588Z",
  "reports": [],
  "flagged": [
   {
@@ -1921,6 +1921,22 @@
    "q": "بـ\"دراغون بول\"، شنو يسمّون اندماج غوكو وفيجيتا؟",
    "a": "فيجيتو أو غوجيتا",
    "flag": "audit: Question expects a single fusion name (Vegito or Gogeta), answer gives both"
+  },
+  {
+   "cat": "order-it",
+   "id": "order-it-5521efe4",
+   "p": 200,
+   "q": "رتّب ألوان قوس قزح من فوگ: الأخضر، الأحمر، الأزرق",
+   "a": "الأحمر، الأخضر، الأزرق",
+   "flag": "audit: Rainbow order given is incorrect"
+  },
+  {
+   "cat": "order-it",
+   "id": "order-it-437c36f4",
+   "p": 400,
+   "q": "رتّب البحيرات العراقية من الأكبر: الحبانية، الثرثار، الرزازة",
+   "a": "الثرثار، الرزازة، الحبانية",
+   "flag": "audit: Lake size order is wrong (Tharthar > Habbaniyah > Razzaza)"
   },
   {
    "cat": "fix-it",
