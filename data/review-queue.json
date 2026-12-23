@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:17:18.588Z",
+ "updated": "2026-12-23T06:50:50.213Z",
  "reports": [],
  "flagged": [
   {
@@ -1937,6 +1937,30 @@
    "q": "رتّب البحيرات العراقية من الأكبر: الحبانية، الثرثار، الرزازة",
    "a": "الثرثار، الرزازة، الحبانية",
    "flag": "audit: Lake size order is wrong (Tharthar > Habbaniyah > Razzaza)"
+  },
+  {
+   "cat": "order-it",
+   "id": "order-it-cf3c8cfc",
+   "p": 400,
+   "q": "رتّب الفترات الحضارية من الأقدم: الوركاء، العبيد، جمدة نصر",
+   "a": "العبيد، الوركاء، جمدة نصر",
+   "flag": "audit: Chronology of the cultural periods is inaccurate"
+  },
+  {
+   "cat": "order-it",
+   "id": "order-it-41f54630",
+   "p": 400,
+   "q": "رتّب الملوك الآشوريين من الأقدم: آشوربانيبال، سنحاريب، سرجون الثاني",
+   "a": "سرجون الثاني، سنحاريب، آشوربانيبال",
+   "flag": "audit: Assyrian king order is wrong"
+  },
+  {
+   "cat": "order-it",
+   "id": "order-it-d40435b3",
+   "p": 600,
+   "q": "رتّب الملوك من الأقدم: أور-نمو، كوريگالزو الأول، نرام سين",
+   "a": "نرام سين، أور-نمو، كوريگالزو الأول",
+   "flag": "audit: The listed kings and their chronological order are obscure and the given answer is likely incorrect."
   },
   {
    "cat": "fix-it",
