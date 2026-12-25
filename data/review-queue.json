@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:50:50.213Z",
+ "updated": "2026-12-25T07:19:00.586Z",
  "reports": [],
  "flagged": [
   {
@@ -2009,6 +2009,22 @@
    "q": "صحّح الخطأ: زقورة عقرقوف بناها نبوخذ نصر",
    "a": "كوريگالزو الأول",
    "flag": "audit: Ziggurat of Aqarqouq not built by Nebuchadnezzar; answer incorrect"
+  },
+  {
+   "cat": "two-words",
+   "id": "two-words-e64c049e",
+   "p": 400,
+   "q": "شنو اسم أكبر نظام شعاب مرجانية بالعالم؟",
+   "a": "الحاجز المرجاني العظيم",
+   "flag": "audit: Answer has three words, not two"
+  },
+  {
+   "cat": "two-words",
+   "id": "two-words-a02b9165",
+   "p": 600,
+   "q": "منو مؤسس مدينة الحلة؟",
+   "a": "صدقة المزيدي",
+   "flag": "audit: Hillah was founded by the Abbasid caliph al‑Mansur, not by Ṣidqah al‑Muzaydi"
   }
  ]
 }
