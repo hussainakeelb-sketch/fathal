@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:19:00.586Z",
+ "updated": "2026-12-26T06:56:40.325Z",
  "reports": [],
  "flagged": [
   {
@@ -2025,6 +2025,22 @@
    "q": "منو مؤسس مدينة الحلة؟",
    "a": "صدقة المزيدي",
    "flag": "audit: Hillah was founded by the Abbasid caliph al‑Mansur, not by Ṣidqah al‑Muzaydi"
+  },
+  {
+   "cat": "yes-no",
+   "id": "yes-no-0d12f369",
+   "p": 400,
+   "q": "إي لو لا: الحضر انضمت لليونسكو قبل بابل؟",
+   "a": "إي، 1985 مقابل 2019",
+   "flag": "audit: Incorrect dates; no evidence that حضر joined UNESCO before Babylon"
+  },
+  {
+   "cat": "yes-no",
+   "id": "yes-no-fa3131b4",
+   "p": 400,
+   "q": "إي لو لا: منتخب العراق شارك بكأس القارات؟",
+   "a": "إي، سنة 2009",
+   "flag": "audit: Iraq never participated in the Confederations Cup"
   }
  ]
 }
