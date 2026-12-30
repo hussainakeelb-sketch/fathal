@@ -685,5 +685,16 @@
   "audited": "2026-11-26",
   "flag": "audit: Birthplace of سليم البصري not confirmed as البتاويين",
   "updated": "2026-11-26"
+ },
+ {
+  "id": "iraqi-series-2d7b4687",
+  "p": 200,
+  "t": "text",
+  "q": "بمسلسل \"تحت موس الحلاق\"، منو الممثل الي لعب شخصية \"عبوسي\" الشهيرة؟",
+  "a": "حمودي الحارثي",
+  "src": "robot",
+  "created": "2026-12-30",
+  "audited": "2026-12-30",
+  "fact": "Hamoudi Al-Harithi played the iconic comedic character Abbousi in Taht Moos Al-Hallaq."
  }
 ]
